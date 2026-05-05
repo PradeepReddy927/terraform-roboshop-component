@@ -9,7 +9,7 @@ variable "environment" {
 }
 
 variable "component" {
-   default = "component"  
+
 } 
 
 variable "domain_name" {
